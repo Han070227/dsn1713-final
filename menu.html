@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Di Rienzo | Menu</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.svg" alt="Di Rienzo Italian Deli" width="160">
+            </a>
+
+            <!-- Mobile hamburger menu -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto gap-xl-5 gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catering.html">Catering</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-4">
+                     <a href="menu.html" class="btn btn-order">Order Now</a>
+
+                     <a href="menu.html" class="nav-cart">
+                         <img src="images/icons/cart.svg" alt="">
+                         <span>Cart</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+</header>
+<main>
+
+    <!-- Menu Hero -->
+<section class="menu-hero">
+
+    <picture>
+    <!-- Mobile Image -->
+    <source
+        media="(max-width: 767.98px)"
+        srcset="images/menu/menu-hero-mobile.webp">
+
+    <!-- Desktop Responsive Images -->
+    <img class="menu-hero-image"
+        src="images/menu/menu-hero-1920.webp"
+        srcset="images/menu/menu-hero-480.webp 480w,
+                images/menu/menu-hero-960.webp 960w,
+                images/menu/menu-hero-1920.webp 1920w"
+        sizes="100vw"
+        alt="Italian pizza, pasta and fresh antipasti on a wooden table">
+</picture>
+    <div class="container menu-hero-container">
+        <div class="row justify-content-lg-end">
+
+            <div class="col-12 col-md-8 col-lg-5">
+
+                <div class="content-card menu-hero-card">
+
+                    <h1>Our Menu</h1>
+
+                    <p>
+                        Try one of our famous Di Rienzo sandwiches,
+                        or homemade pasta dishes made from old-world
+                        recipes handed down through generations using
+                        only the freshest ingredients.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+    <!-- Menu Categories -->
+<nav class="menu-categories d-none d-lg-block"
+    aria-label="Menu categories">
+
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center gap-3">
+
+            <a href="#sandwiches" class="btn btn-category">
+                Sandwiches
+            </a>
+
+            <a href="#meals" class="btn btn-category">
+                Meals to Go
+            </a>
+
+            <a href="#pasta" class="btn btn-category">
+                Pasta
+            </a>
+
+            <a href="#pastries" class="btn btn-category">
+                Pastries
+            </a>
+
+            <a href="#specials" class="btn btn-category">
+                Daily Specials
+            </a>
+
+        </div>
+    </div>
+
+</nav>
+    <!-- Menu Items -->
+
+
+<!-- Menu Items -->
+<section class="menu-items bg-brand-gold" id="sandwiches">
+
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- 01 - Italian Combo Sandwich -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/combo.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Italian combo sandwich with cold cuts"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Italian Combo Sandwich</h2>
+                            <span class="menu-price">$12.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Loaded with traditional Italian cold cuts
+                            Soppressata Calabrese, Hot Capicollo,
+                            Prosciutto Cotto, Provolone, Cheese,
+                            Lettuce, Tomato, Mustard
+                        </p>
+
+                       <div class="menu-dietary">
+
+                            <span>
+                                <img src="images/icons/vegetarian.svg" alt="">
+                                Vegetarian
+                            </span>
+
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+
+                            <span>
+                                <img src="images/icons/dairy.svg" alt="">
+                                Contains Dairy
+                            </span>
+
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+</div>
+                </article>
+            </div>
+
+            <!-- 02 - Meatball Sandwich -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/meatball.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Meatball sandwich topped with melted cheese"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Meatball Sandwich</h2>
+                            <span class="menu-price">$10.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Ground pork, beef and veal in a tomato
+                            sauce, topped with mozzarella cheese
+                        </p>
+
+                        <div class="menu-dietary">
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+
+                            <span>
+                                <img src="images/icons/dairy.svg" alt="">
+                                Contains Dairy
+                            </span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+
+            <!-- 03 - Chicken Parmesan -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/chicken.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Chicken parmesan sandwich with tomato sauce and cheese"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Chicken Parmesan</h2>
+                            <span class="menu-price">$11.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Breaded Chicken cutlet in a light tomato
+                            sauce topped with mozzarella cheese
+                        </p>
+
+                        <div class="menu-dietary">
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+
+                            <span>
+                                <img src="images/icons/dairy.svg" alt="">
+                                Contains Dairy
+                            </span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+
+            <!-- 04 - Roasted Vegetable Sandwich -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/vegetable.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Roasted vegetable sandwich on a toasted bread bun"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Roasted Vegetable Sandwich</h2>
+                            <span class="menu-price">$10.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Oven roasted zucchini, bell peppers, Italian
+                            eggplant. On a sturdy bread bun
+                        </p>
+
+                        <div class="menu-dietary">
+                            <span>
+                                <img src="images/icons/vegetarian.svg" alt="">
+                                Vegetarian
+                            </span>
+
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+
+            <!-- 05 - Tuna Sandwich -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/tuna.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Tuna sandwich with lettuce and tomato"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Tuna Sandwich</h2>
+                            <span class="menu-price">$9.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Tuna, Tomato, Lettuce, Mayo
+                        </p>
+
+                        <div class="menu-dietary">
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+
+                            <span>
+                                <img src="images/icons/dairy.svg" alt="">
+                                Contains Dairy
+                            </span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+
+            <!-- 06 - Prosciutto Sandwich -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card menu-card h-100">
+
+                    <img src="images/menu/prosciutto.webp"
+                        class="card-img-top menu-item-image"
+                        alt="Prosciutto sandwich with cheese and fresh vegetables"
+                        loading="lazy">
+
+                    <div class="card-body">
+
+                        <div class="menu-item-heading">
+                            <h2>Prosciutto Sandwich</h2>
+                            <span class="menu-price">$13.99</span>
+                        </div>
+
+                        <p class="menu-description">
+                            Prosciutto, havarti, lettuce, tomato, mustard
+                        </p>
+
+                        <div class="menu-dietary">
+                            <span>
+                                <img src="images/icons/gluten.svg" alt="">
+                                Contains Gluten
+                            </span>
+
+                            <span>
+                                <img src="images/icons/dairy.svg" alt="">
+                                Contains Dairy
+                            </span>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-add-cart">
+                                Add To Cart
+                            </button>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+</main>
+<!-- Footer -->
+<footer class="site-footer" id="contact">
+
+    <div class="container footer-top">
+        <div class="row g-4">
+
+            <!-- Quick Links -->
+            <div class="col-12 col-md-3 offset-md-1">
+                <h3>Quick Links</h3>
+
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="catering.html">Catering</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Us -->
+            <div class="col-12 col-md-5">
+                <h3>Contact Us</h3>
+
+                <address>
+                    <p>111 Beech Street, Ottawa,<br>
+                    ON K1S 4P1</p>
+
+                    <p>
+                        <a href="tel:+16137924037">
+                            (613) 792-4037
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://dirienzo.ca">
+                            dirienzo.ca
+                        </a>
+                    </p>
+
+                    <p>
+                        Weekday: 8:30 AM - 7:00 PM<br>
+                        Weekend: 10:00 AM - 5:00 PM
+                    </p>
+                </address>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-12 col-md-3">
+                <div class="footer-social d-flex gap-3">
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="images/icons/instagram.svg" alt="">
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <img src="images/icons/facebook.svg" alt="">
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-lg-row
+                    justify-content-between align-items-center gap-3">
+
+            <p class="mb-0">
+                &copy; 2026 Di Rienzo. All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <span>|</span>
+                <a href="#">Terms of Service</a>
+                <span>|</span>
+                <a href="#">Site Credits</a>
+            </div>
+
+        </div>
+    </div>
+
+</footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- SweetAlert2 Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+
+</html>
